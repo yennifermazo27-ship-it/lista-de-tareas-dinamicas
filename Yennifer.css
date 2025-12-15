@@ -1,0 +1,62 @@
+body {
+font-family: Arial, sans-serif;
+background:yellowgreen;
+display: flex;
+justify-content: center;
+padding: 40px;
+}
+
+
+.app {
+background:yellow;
+width: 360px;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+
+.form {
+display: flex;
+gap: 10px;
+margin-bottom: 20px;
+}
+
+
+input, select {
+flex: 1;
+padding: 10px;
+border-radius: 8px;
+border: 1px solid maroon;
+}
+
+
+button {
+width: 100%;
+padding: 12px;
+border: none;
+border-radius: 10px;
+background:red ;
+font-weight: bold;
+cursor: pointer;
+margin-bottom: 20px;
+}
+
+
+.tasks {
+display: flex;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+
+.task {
+padding: 10px 14px;
+border-radius: 20px;
+font-size: 14px;
+}
+
+
+.pendiente { background: mediumaquamarine; }
+.proceso { background:orange; }
+.finalizado { background: green; }
